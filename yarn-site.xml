@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<!-- 阶段③（Hadoop 3.3.4，node1/node2/node3 三台一致） -->
+<configuration>
+  <property>
+    <name>yarn.resourcemanager.hostname</name>
+    <value>node1</value>
+  </property>
+  <property>
+    <name>yarn.nodemanager.aux-services</name>
+    <value>mapreduce_shuffle</value>
+  </property>
+</configuration>
